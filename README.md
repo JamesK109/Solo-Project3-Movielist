@@ -22,8 +22,6 @@
 - Database schema and seed data are imported using phpMyAdmin
 - To update the application:
   1. Upload modified files to the server using cPanel
-  2. api.php belongs in api folder
-  3. All frontend files can stay in public.html root
   4. Clear the Bluehost cache if enabled
   5. Hard refresh the browser (Ctrl + Shift + R)
 
